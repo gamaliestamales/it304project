@@ -87,13 +87,49 @@ section {
     text-align: center;
     color: #374151;
     font-size: 135%;
-    font-weight: lighter;
 }
 
 
+/* Application Section Design Content (AI generated) */
+.usage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 700px;
+  margin: 40px auto 0;
+  text-align: left;
+}
 
+.usage-box {
+  background: #ffffff;
+  border: 1px solid #e2e5e9;
+  border-top: 3px solid #008080; /* swap for your teal if it differs */
+  border-radius: 6px;
+  padding: 24px;
+  min-height: 190px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  line-height: 1.6;
+}
 
+@media (max-width: 700px) {
+  .usage-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
+/* Real World Example Box (AI generated) */
+.big-box {
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 100%;
+  min-height: 24rem;
+  background: #ffffff;
+  border: 2px solid teal;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+/* Discloure Section Design Content (AI generated) */
 .disclosure-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -136,4 +172,49 @@ section {
   .disclosure-grid {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* Introduction Section Callout Boxes (AI generated) */
+.intro-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 920px;
+  width: 90%;
+  margin: 40px auto 0;
+}
+
+.intro-box {
+  background: #e3f6f8;
+  border-left: 3px solid #0fa0b3;
+  border-radius: 14px;
+  padding: 26px 32px 30px;
+  text-align: left;
+}
+
+.intro-box p {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.85;
+  color: #111827;
+}
+
+.intro-box strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.intro-box em {
+  font-style: italic;
+}
+
+.intro-box a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #6ec7d2;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
