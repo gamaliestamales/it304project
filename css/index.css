@@ -28,6 +28,13 @@ nav a {
     color: grey;
     text-decoration: none;
     padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+nav a:hover {
+  color: teal;
+  transition: color 0.2s ease;
+  font-weight: 700;
 }
 
 nav {
@@ -38,12 +45,13 @@ nav {
 
 .section-label {
     font-family:"Space Mono", monospace;
-    color: grey;
+    color: #4b5563;
     letter-spacing: 1px;
-    padding-left: 30%;
+    text-align: center;
     margin-top: 3rem;
-    font-weight: 100;
-    
+    font-weight: bold;
+    font-size: 0.78rem;
+    text-transform: uppercase;
 }
 
 .section-label::before {
@@ -79,14 +87,21 @@ section {
 .section-title {
     text-align: center;
     font-size: 175%;
-    padding-right: 23%;
+    color:teal;
+    
     
 }
 
 .section-body {
-    text-align: center;
-    color: #374151;
-    font-size: 135%;
+    text-align: left;
+    color: black;
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+    max-width: 50%;
+    margin: 0 auto;
+    margin-top: 20px;
+
 }
 
 
@@ -217,4 +232,208 @@ section {
   text-decoration-color: #6ec7d2;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
+}
+
+.references p{
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color:black;
+  margin-bottom: 1rem;
+  text-align: left;
+  max-width: 600px;
+  padding-right: 1rem;
+}
+
+/* Case Study Card (AI generated) */
+
+.case-card {
+  background: #ffffff;
+  border: 1px solid #e2e5e9;
+  border-top: 3px solid #008080;
+  border-radius: 6px;
+  padding: 24px 28px;
+  margin: 0 auto;
+  min-height: 200px;
+  text-align: left;
+  line-height: 1.5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+  max-width: 800px;
+}
+
+.case-part {
+  min-height: 3rem;
+  padding: 1rem 0;
+  border-top: 1px solid #e2e5e9;
+}
+
+.case-part:first-child {
+  border-top: none;
+}
+
+.case-label {
+  font-family: "Space Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #008080;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.case-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.case-location {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.case-section{
+  font-size:1.1rem;
+  color:#4b5563;
+  font-weight: 600;
+  font-family: "Space Mono", monospace;
+  margin:auto;
+}
+
+.case-text {
+  font-size: 1rem;
+  color:black;
+
+}
+
+/* Clearview AI Image Alignment (AI generated) */
+.media-row {
+  display: flex;
+  align-items: center;   /* use flex-start to line the text up with the top of the image */
+  gap: 24px;
+  flex-direction: row-reverse;
+}
+
+.media-img {
+  width: 40%;            /* raise to 50% for a bigger image */
+  height: auto;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.media-row .case-text {
+  flex: 1;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .media-row {
+    flex-direction: column;
+  }
+
+  .media-img {
+    width: 100%;
+  }
+}
+
+/* Ethical Implications Section */
+.ethics-list {
+    max-width: 800px;
+    width: 90%;
+    margin: 2rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.ethics-item {
+    border-left: 3px solid teal;
+    padding-left: 1.25rem;
+}
+
+.ethics-item-title {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 0.5rem 0;
+}
+
+.ethics-item-body {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: #374151;
+    margin: 0;
+}
+
+
+/* Recommendations Section */
+.rec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 900px;
+    width: 90%;
+    margin: 2.5rem auto 0;
+    text-align: left;
+}
+
+.rec-card {
+    background: #ffffff;
+    border: 1px solid #e2e5e9;
+    border-top: 3px solid teal;
+    border-radius: 6px;
+    padding: 28px;
+}
+
+.rec-lens-label {
+    display: block;
+    font-family: "Space Mono", monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: teal;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+}
+
+.rec-card-title {
+    font-family: "Manrope", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 1.25rem 0;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e2e5e9;
+}
+
+.rec-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.rec-list li {
+    font-family: "Manrope", sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: #374151;
+    border-left: 3px solid #cbd5e1;
+    padding-left: 0.9rem;
+}
+
+.rec-list strong {
+    color: #111827;
+}
+
+@media (max-width: 700px) {
+    .rec-grid {
+        grid-template-columns: 1fr;
+    }
 }
